@@ -1,6 +1,6 @@
 Welcome to the docker-semanticmediawiki wiki!
 # FAQ
-## How do I reset the Sysop password
+## How do I reset the Sysop password?
 https://www.mediawiki.org/wiki/Manual:Resetting_passwords shows how to do it
 e.g. attach to your container e.g. with the run script or by
 docker exec -it smw /bin/bash
